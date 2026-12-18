@@ -1,0 +1,6 @@
+framework module SifliImageLib {
+  umbrella header "SifliImageLib.h"
+  export *
+
+  module * { export * }
+}
