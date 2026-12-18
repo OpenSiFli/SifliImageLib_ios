@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "SifliImageLib",
     platforms: [
-        .iOS(.v15),
+        .iOS(.v13),
         .macOS(.v10_15)
     ],
     products: [
@@ -18,7 +18,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/OpenSiFli/SifliOCore.git",
-            .upToNextMajor(from: "2.2.7")
+            .upToNextMajor(from: "2.2.8")
         )
     ],
     targets: [
